@@ -1,0 +1,51 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="The Bluffer"
+config/version="1.0.2"
+run/main_scene="uid://bu57bu371utqm"
+config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/bg_color=Color(0.13333334, 0.09019608, 0.047058824, 1)
+boot_splash/show_image=false
+boot_splash/stretch_mode=4
+config/icon="uid://dyi8nioga26lc"
+
+[autoload]
+
+SaveManager="*uid://2xd3m8yh10sn"
+AssetManager="*uid://dd7flja66a6wd"
+GameDataManager="*uid://cg62die6wcxnl"
+AudioManager="*uid://divtqnjmpymdi"
+SceneManager="*uid://c4n3gv7oe1504"
+GameConfig="*uid://bsnikl1wupsbh"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[internationalization]
+
+rendering/root_node_layout_direction=1
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

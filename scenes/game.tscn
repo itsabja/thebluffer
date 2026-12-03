@@ -1,0 +1,678 @@
+[gd_scene format=3 uid="uid://b7vf6as6kdw8v"]
+
+[ext_resource type="Shader" uid="uid://neoowdx77xpj" path="res://shaders/color.gdshader" id="1_0y7ue"]
+[ext_resource type="Script" uid="uid://bda1st2iise6r" path="res://scripts/game_screen.gd" id="1_screen"]
+[ext_resource type="Texture2D" uid="uid://ck84cs5rkp6tu" path="res://assets/image/TopBar/popularity.png" id="2_d2ra4"]
+[ext_resource type="FontFile" uid="uid://dqkrpw6mhidur" path="res://assets/fonts/Estedad/Estedad-SemiBold.ttf" id="3_kvuet"]
+[ext_resource type="Texture2D" uid="uid://bt3j6frqh7wai" path="res://assets/image/TopBar/power.png" id="3_uvkbw"]
+[ext_resource type="Texture2D" uid="uid://nfblpdg358ad" path="res://assets/image/TopBar/wealth.png" id="4_m35ns"]
+[ext_resource type="Texture2D" uid="uid://pypqi8b7w67v" path="res://assets/image/TopBar/security.png" id="5_ndq05"]
+[ext_resource type="Texture2D" uid="uid://bt43wxnml345k" path="res://assets/image/bg4.png" id="6_7vqqc"]
+[ext_resource type="FontFile" uid="uid://cf0c5s8nt3bhf" path="res://assets/fonts/Estedad/Estedad-ExtraBold.ttf" id="7_bbexd"]
+[ext_resource type="FontFile" uid="uid://btl312sleqdx1" path="res://assets/fonts/Estedad/Estedad-Light.ttf" id="8_hvd0h"]
+[ext_resource type="Texture2D" uid="uid://b8fnwgs58dh0e" path="res://assets/image/images.webp" id="9_6wuah"]
+[ext_resource type="Script" uid="uid://dprdshdx3w6p2" path="res://scripts/game.gd" id="9_d2ra4"]
+[ext_resource type="FontFile" uid="uid://c72rgbvqcc4t4" path="res://assets/fonts/Estedad/Estedad-Medium.ttf" id="10_fwnt4"]
+
+[sub_resource type="Gradient" id="Gradient_8cj0n"]
+offsets = PackedFloat32Array(0, 0.9985163)
+colors = PackedColorArray(0.13333334, 0.09019608, 0.047058824, 1, 0.13333334, 0.09019608, 0.047058824, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ckhyy"]
+gradient = SubResource("Gradient_8cj0n")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ibc4y"]
+bg_color = Color(0.13333334, 0.09019608, 0.047058824, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.4117647, 0.3254902, 0.17254902, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_back_normal"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.50341094, 0.014572115, 0.10430328, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.30996448, 0.0057169767, 0.05043926, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_back_pressed"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 6.0
+bg_color = Color(0.3882353, 0.007843138, 0.07058824, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.23529412, 0.003921569, 0.03529412, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_back_hover"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.61960787, 0.039215688, 0.14509805, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.30996448, 0.0057169767, 0.05043926, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+corner_detail = 1
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_focus"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p57ef"]
+shader = ExtResource("1_0y7ue")
+shader_parameter/percent = 0.5
+shader_parameter/overlay_color = Color(0.95, 0.78, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ettpm"]
+bg_color = Color(0.4117647, 0.3254902, 0.17254902, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u5sy4"]
+shader = ExtResource("1_0y7ue")
+shader_parameter/percent = 0.5
+shader_parameter/overlay_color = Color(0.95, 0.78, 0.3, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gee14"]
+shader = ExtResource("1_0y7ue")
+shader_parameter/percent = 0.5
+shader_parameter/overlay_color = Color(0.95, 0.78, 0.3, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0tnpc"]
+shader = ExtResource("1_0y7ue")
+shader_parameter/percent = 0.5
+shader_parameter/overlay_color = Color(0.95, 0.78, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_su6j5"]
+bg_color = Color(0.6, 0.5019608, 0.2627451, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.40392157, 0.31764707, 0.16862746, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rkyle"]
+bg_color = Color(0.6039216, 0.5058824, 0.22745098, 0.6509804)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.5137255, 0.42352942, 0.19215687, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yynnb"]
+bg_color = Color(0.6117647, 0.5137255, 0.23529412, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.37254903, 0.28627452, 0.14509805, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d2ra4"]
+bg_color = Color(0.50341094, 0.014572115, 0.10430328, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.30996448, 0.0057169767, 0.05043926, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uvkbw"]
+bg_color = Color(0.27136284, 0.42451987, 0, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.17398193, 0.28154293, 0, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_single_brown"]
+bg_color = Color(0.2627451, 0.19215687, 0.09803922, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.4117647, 0.3254902, 0.17254902, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_auto_bg"]
+bg_color = Color(0.13333334, 0.09019608, 0.047058824, 0.92)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.4117647, 0.3254902, 0.17254902, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_auto_fill"]
+bg_color = Color(0.84, 0.69, 0.28, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Main" type="Control" unique_id=811172393]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_screen")
+metadata/edit_horizontal_guides = [193.0, 1690.0]
+
+[node name="Bachground" type="TextureRect" parent="." unique_id=27444350]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_ckhyy")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MainLayout" type="MarginContainer" parent="." unique_id=1372939636]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainLayout" unique_id=1098081661]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopHeader" type="MarginContainer" parent="MainLayout/VBoxContainer" unique_id=40863015]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HeaderPanel" type="PanelContainer" parent="MainLayout/VBoxContainer/TopHeader" unique_id=1782077027]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ibc4y")
+
+[node name="HeaderMargin" type="MarginContainer" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel" unique_id=1878728284]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="HeaderHBox" type="HBoxContainer" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin" unique_id=1555035841]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MarginContainer2" type="MarginContainer" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin/HeaderHBox" unique_id=430136038]
+layout_mode = 2
+theme_override_constants/margin_right = 20
+
+[node name="BackToMenuButton" type="Button" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin/HeaderHBox/MarginContainer2" unique_id=2033863197]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 85)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_back_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_back_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_focus")
+text = "منوی اصلی"
+
+[node name="CharacterBadgeLabel" type="Label" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin/HeaderHBox" unique_id=1593552375]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.95, 0.85, 0.56, 1)
+theme_override_fonts/font = ExtResource("3_kvuet")
+theme_override_font_sizes/font_size = 50
+text = "دونالد ترامپ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin/HeaderHBox" unique_id=1595310687]
+layout_mode = 2
+theme_override_constants/margin_right = 20
+
+[node name="StepsBadgeLabel" type="Label" parent="MainLayout/VBoxContainer/TopHeader/HeaderPanel/HeaderMargin/HeaderHBox/MarginContainer" unique_id=1285083350]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.84, 0.76, 0.58, 0.9)
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 32
+text = "تصمیم ۱"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="TopBox" type="MarginContainer" parent="MainLayout/VBoxContainer" unique_id=1701473679]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="MainLayout/VBoxContainer/TopBox" unique_id=1778997572]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ibc4y")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer" unique_id=56802535]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer" unique_id=1788227607]
+custom_minimum_size = Vector2(0, 114)
+layout_mode = 2
+
+[node name="popularity" type="VBoxContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=558126769]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/popularity" unique_id=398299540]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="PopImage" type="TextureRect" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/popularity/MarginContainer" unique_id=1356863990]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_p57ef")
+layout_mode = 2
+texture = ExtResource("2_d2ra4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="line1" type="Panel" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=157448686]
+custom_minimum_size = Vector2(30, 70)
+custom_maximum_size = Vector2(5, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_ettpm")
+
+[node name="power" type="VBoxContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=1366249425]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/power" unique_id=1482506068]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 16
+
+[node name="PowImage" type="TextureRect" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/power/MarginContainer" unique_id=1380398023]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_u5sy4")
+layout_mode = 2
+texture = ExtResource("3_uvkbw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="line2" type="Panel" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=880962085]
+custom_minimum_size = Vector2(30, 70)
+custom_maximum_size = Vector2(5, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_ettpm")
+
+[node name="wealth" type="VBoxContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=294425649]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/wealth" unique_id=2045399040]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 15
+
+[node name="WeaImage" type="TextureRect" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/wealth/MarginContainer" unique_id=662756111]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_gee14")
+layout_mode = 2
+texture = ExtResource("4_m35ns")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="line3" type="Panel" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=1050087159]
+custom_minimum_size = Vector2(30, 70)
+custom_maximum_size = Vector2(5, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_ettpm")
+
+[node name="security" type="VBoxContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer" unique_id=1690135822]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/security" unique_id=8445081]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 18
+
+[node name="SecImage" type="TextureRect" parent="MainLayout/VBoxContainer/TopBox/PanelContainer/MarginContainer/HBoxContainer/security/MarginContainer" unique_id=1322421670]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_0tnpc")
+layout_mode = 2
+texture = ExtResource("5_ndq05")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="YellowBox" type="MarginContainer" parent="MainLayout/VBoxContainer" unique_id=1666797578]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox" unique_id=523649624]
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_su6j5")
+
+[node name="TextureRect" type="TextureRect" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer" unique_id=366075719]
+layout_mode = 2
+texture = ExtResource("6_7vqqc")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer" unique_id=300569130]
+modulate = Color(1, 1, 1, 0.59607846)
+layout_mode = 2
+color = Color(0.6, 0.5019608, 0.2627451, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer" unique_id=1481650081]
+layout_mode = 2
+theme_override_constants/margin_left = 46
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 46
+theme_override_constants/margin_bottom = 42
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer" unique_id=1732377825]
+layout_mode = 2
+
+[node name="DialogueText" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer" unique_id=512244520]
+layout_mode = 2
+theme_override_constants/margin_bottom = 30
+
+[node name="PanelContainer" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/DialogueText" unique_id=820485858]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rkyle")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/DialogueText/PanelContainer" unique_id=1448604468]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 20
+
+[node name="DialogueContent" type="VBoxContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/DialogueText/PanelContainer/MarginContainer" unique_id=352305744]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CardTitle" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/DialogueText/PanelContainer/MarginContainer/DialogueContent" unique_id=655218205]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("7_bbexd")
+theme_override_font_sizes/font_size = 54
+text = "عنوان کارت"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CardText" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/DialogueText/PanelContainer/MarginContainer/DialogueContent" unique_id=626384262]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("8_hvd0h")
+theme_override_font_sizes/font_size = 44
+text = "متن کارت اینجا نمایش داده می‌شود."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ImageBox" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer" unique_id=669901445 node_paths=PackedStringArray("left_button", "right_button", "single_button")]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 0
+script = ExtResource("9_d2ra4")
+left_button = NodePath("../BottomBox/VBoxContainer/TwoButtonsRow/LeftButton")
+right_button = NodePath("../BottomBox/VBoxContainer/TwoButtonsRow/RightButton")
+single_button = NodePath("../BottomBox/VBoxContainer/SingleButtonContainer")
+
+[node name="CardStage" type="Control" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/ImageBox" unique_id=253666787]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/ImageBox/CardStage" unique_id=1998639991]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_yynnb")
+
+[node name="CardImage" type="TextureRect" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/ImageBox/CardStage/PanelContainer" unique_id=1187898136]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("9_6wuah")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="AuraTint" type="ColorRect" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/ImageBox/CardStage/PanelContainer" unique_id=119273680]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="BottomBox" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer" unique_id=1370881345]
+layout_mode = 2
+theme_override_constants/margin_top = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox" unique_id=2015643985]
+layout_mode = 2
+
+[node name="TwoButtonsRow" type="HBoxContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer" unique_id=1011172065]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="LeftButton" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow" unique_id=1703150972]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 122)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_d2ra4")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow/LeftButton" unique_id=869728407]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="Text" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow/LeftButton/MarginContainer" unique_id=1291242354]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 42
+text = "گزینه چپ"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="RightButton" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow" unique_id=920872877]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 122)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uvkbw")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow/RightButton" unique_id=217893155]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="Text" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/TwoButtonsRow/RightButton/MarginContainer" unique_id=553659550]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 42
+text = "گزینه راست"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="SingleButtonContainer" type="PanelContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer" unique_id=1184164131]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 122)
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_single_brown")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/SingleButtonContainer" unique_id=1772340985]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 18
+
+[node name="SingleButtonText" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/SingleButtonContainer/MarginContainer" unique_id=1628494529]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 44
+text = "ادامه"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="AutoContainer" type="VBoxContainer" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer" unique_id=234160961]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 122)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="AutoHintLabel" type="Label" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/AutoContainer" unique_id=1266521818]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.16, 0.11, 0.05, 0.85)
+theme_override_fonts/font = ExtResource("10_fwnt4")
+theme_override_font_sizes/font_size = 34
+text = "تاخیر تا ادامه بازی ..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AutoProgressBar" type="ProgressBar" parent="MainLayout/VBoxContainer/YellowBox/PanelContainer/MarginContainer/VBoxContainer/BottomBox/VBoxContainer/AutoContainer" unique_id=380830950]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_auto_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_auto_fill")
+max_value = 1.0
+show_percentage = false
