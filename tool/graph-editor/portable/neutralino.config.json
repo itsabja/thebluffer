@@ -1,0 +1,37 @@
+{
+  "applicationId": "com.thegambler.tgsge",
+  "version": "1.0.0",
+  "defaultMode": "window",
+  "port": 48732,
+  "documentRoot": "/dist/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": false,
+  "enableExtensions": false,
+  "singlePageServe": true,
+  "dataLocation": "app",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "modes": {
+    "window": {
+      "title": "The Gambler Story Graph Editor (TGSGE)",
+      "width": 1440,
+      "height": 900,
+      "minWidth": 960,
+      "minHeight": 600,
+      "center": true,
+      "fullScreen": false,
+      "maximize": false,
+      "alwaysOnTop": false,
+      "icon": "/icon.png",
+      "enableInspector": false,
+      "borderless": false,
+      "resizable": true,
+      "hidden": false,
+      "useSavedState": true,
+      "exitProcessOnClose": true
+    }
+  }
+}

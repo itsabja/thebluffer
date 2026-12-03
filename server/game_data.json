@@ -1,0 +1,1834 @@
+{
+    "json_version": "2.0.0",
+    "game_version": "1.0.0",
+    "menu": {
+        "title": "بلوف زن",
+        "start": true,
+        "music": "menu",
+        "text": "به «بلوف زن» خوش آمدید! راهنمای مسافران اتاق جنگ می‌گوید: هرگز با سبیلِ یخ‌زده، دست خونی و پرونده‌ی لو‌رفته به ایران حمله نکنید! چون در ۴۰ روزِ جنگ رمضان، بلوف‌هایشان زیر پای مردم و موشک‌های ایران دود ‌شد."
+    },
+    "assets": {
+        "images": [],
+        "music": {
+            "menu": "https://cybarg.ir/game/uploads/audio/menu2.mp3"
+        }
+    },
+    "characters": {
+        "trump": {
+            "name": "ترامپ",
+            "start": "intro",
+            "cards": {
+                "intro": {
+                    "type": "auto",
+                    "title": "فصل اول: دکمه‌ی گمشده",
+                    "text": "واشنگتن، شبِ اول جنگ رمضان...",
+                    "image": "trump_intro",
+                    "music": "intro",
+                    "delay": 2.5,
+                    "goto": "t_c1_start"
+                },
+                "t_c1_start": {
+                    "type": "two_button",
+                    "title": "بحرانِ دوگانه در اتاق بیضی",
+                    "text": "پرونده‌های جزیره اپستین رو شده و معترضان جلوی کاخ سفید پلاکارد «خشم اپستین» دستشان گرفته‌اند! از آن طرف نتانیاهو التماس حمله به ایران را دارد. چطور حواس دنیا را پرت کنید؟",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "یافتن دکمه ظریف!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+1",
+                                "security": "-1",
+                                "wealth": "-1"
+                            },
+                            "goto": "t_b1_button_hunt"
+                        },
+                        "right": {
+                            "label": "حمله برای حواس‌پرتی!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-1"
+                            },
+                            "goto": "t_b2_epstein_distract"
+                        }
+                    }
+                },
+                "t_b1_button_hunt": {
+                    "type": "two_button",
+                    "title": "جستجوی دکمه‌ی جادویی!",
+                    "text": "یادتان افتاده ظریف زمانی گفته بود آمریکا با یک دکمه سیستم دفاعی ایران را از کار می‌اندازد! کل پنتاگون را ریخته‌اید به هم دنبال آن دکمه. وزیر جنگ با تعجب می‌گوید: «قربان، فقط دکمه نوشابه رژیمی روی میزتان است!»",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "فشار دادن دکمه نوشابه",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "t_b1_boom"
+                        },
+                        "right": {
+                            "label": "تهدید با کپس‌لاک!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "+1"
+                            },
+                            "goto": "t_b2_capslock"
+                        }
+                    }
+                },
+                "t_b1_boom": {
+                    "type": "single_button",
+                    "title": "روز سوم: سه‌شنبه‌ای که نیامد!",
+                    "text": "به جای خاموش شدن پدافند ایران، عملیات «وعده صادق ۴» با رمز «یا حیدر کرار» شروع شد! موشک‌های خرمشهر ۴ و فتاح پایگاه‌های منطقه را شخم زدند. پیشخدمت به جای نوشابه، کپسول اکسیژن آورد!",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "بگویید طبق برنامه است",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "t_ch2_hormuz"
+                    }
+                },
+                "t_b2_epstein_distract": {
+                    "type": "two_button",
+                    "title": "تئاتر جنگ و خشم اپستین",
+                    "text": "رسانه‌ها تیتر زده‌اند جنگ برای فرار از پرونده اپستین است! تیم رسانه‌ای پیشنهاد می‌دهد با کلیپ‌های بازی «کال‌آودیوتی» جنگ را بفروشید، ولی فرماندهان ناو جرالدفورد را پیشنهاد می‌کنند.",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "پخش کلیپ کال‌آودیوتی",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "t_b2_cod_video"
+                        },
+                        "right": {
+                            "label": "اعزام ناو جرالدفورد",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-2"
+                            },
+                            "goto": "t_b3_ford_carrier"
+                        }
+                    }
+                },
+                "t_b2_capslock": {
+                    "type": "single_button",
+                    "title": "نبردِ کپس‌لاک با موشک",
+                    "text": "پست شما با سی علامت تعجب یک میلیون لایک خورد، اما هم‌زمان موج موشک‌های ایران رادارهای منطقه را کور کرد! حتی لوگوی تروث‌سوشال روی مانیتور اتاق جنگ پرپر می‌زند.",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "تماس با ایلان ماسک",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "+0",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "t_b2_starlink"
+                    }
+                },
+                "t_b2_cod_video": {
+                    "type": "single_button",
+                    "title": "سوتیِ اشتراکِ استارشیلد!",
+                    "text": "وسط افتخار به کلیپ کال‌آودیوتی، فاش شد ارتش برای پهپادهای انتحاری‌اش اشتراک زمینی ارزان استارشیلد را خریده تا پول هوایی ندهد! ایلان ماسک عصبانی‌تر از همیشه زنگ زده.",
+                    "image": "oval_office",
+                    "music": "action",
+                    "button": {
+                        "label": "جواب دادن به ایلان",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_b2_starlink"
+                    }
+                },
+                "t_b3_ford_carrier": {
+                    "type": "single_button",
+                    "title": "دودِ ناو ۱۳ میلیارد دلاری!",
+                    "text": "هنوز عکس یادگاری‌تان با ناو غول‌پیکر جرالدفورد خشک نشده بود که در ناو آتش‌سوزی عظیم راه افتاد! ۲۰۰ خدمه دود گرفتند و ناو ۱۳ میلیاردی با دنده عقب تا جزیره کرت یونان فرار کرد!",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "سانسور عکس‌های دود!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-2",
+                            "security": "-1",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_b3_thaad_radar"
+                    }
+                },
+                "t_b3_thaad_radar": {
+                    "type": "single_button",
+                    "title": "پودر شدنِ رادار ۱۳۶ میلیونی!",
+                    "text": "خبر دوم بدتر است: موشک‌های ایرانی رادار فوق‌پیشرفته تاد (AN/TPY-2) را در پایگاه امیرسلطان پودر کردند! ژنرال‌ها می‌گویند چشم‌های پدافند منطقه کور شد.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "بررسی وضعیت تنگه هرمز",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "+0",
+                            "power": "-1",
+                            "security": "-2",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_ch2_hormuz"
+                    }
+                },
+                "t_b2_starlink": {
+                    "type": "two_button",
+                    "title": "ماجرای «غنیمت حلال» استارلینک!",
+                    "text": "ایلان با موهای سیخ‌سیخ داد می‌زند: «دونالد! آن دیش‌های استارلینکی که برای آشوب فرستادیم افتاد دست مهندس‌های ایرانی؛ اسمش را گذاشته‌اند غنیمت حلال و با آن پهپاد هدایت می‌کنند!»",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "گردن ایلان بیندازید!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "-1"
+                            },
+                            "goto": "t_ch2_hormuz"
+                        },
+                        "right": {
+                            "label": "حمله سایبری به سرورها",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "+0",
+                                "wealth": "-1"
+                            },
+                            "goto": "t_m_amazon"
+                        }
+                    }
+                },
+                "t_ch2_hormuz": {
+                    "type": "auto",
+                    "title": "فصل دوم: قفلِ هرمز",
+                    "text": "قیمت بنزین روی سقف، بورس روی زمین...",
+                    "image": "war_room",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "t_m_hormuz"
+                },
+                "t_m_hormuz": {
+                    "type": "two_button",
+                    "title": "تنگه هرمز قفل شد!",
+                    "text": "ایران تنگه را برای دشمنان بست و فقط به کشتی‌های دوست اجازه عبور داد. قیمت بنزین در تگزاس مثل موشک بالستیک پریده بالا و کامیون‌دارها بوق اعتراض می‌زنند!",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "شعبده نفت ۹۷ دلاری!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+1"
+                            },
+                            "goto": "t_m_oil_spin"
+                        },
+                        "right": {
+                            "label": "اعزام جنگنده‌های F-35!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-1"
+                            },
+                            "goto": "t_m_code7700"
+                        }
+                    }
+                },
+                "t_m_oil_spin": {
+                    "type": "single_button",
+                    "title": "معمای نفت ۹۷ دلاری!",
+                    "text": "جلوی دوربین گفتید: «این‌قدر نفت داریم که قیمت ۹۷ دلار است نه ۳۰۰ دلار!» خبرنگار پرسید پس چرا وال‌استریت قرمز است؟ گفتید آن بورس مالِ دموکرات‌هاست!",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "فرار از خبرنگاران",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "+0",
+                            "security": "+0",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_m_amazon"
+                    }
+                },
+                "t_m_code7700": {
+                    "type": "single_button",
+                    "title": "فریادِ «کد ۷۷۰۰» روی رادار!",
+                    "text": "پدافند یکپارچه و اپتیکی ایران بدون روشن کردن رادار، دو F-16 و یک F-35 را قفل کرد! خلبان‌ها روی فرکانس ۷۷۰۰ اضطراری جیغ کشیدند و پا به فرار گذاشتند. تا الان ۱۷۰ پهپادمان هم شکار شده!",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "بگویید تمرین آکروباتیک بود!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-2",
+                            "security": "-1",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_m_streets"
+                    }
+                },
+                "t_m_amazon": {
+                    "type": "single_button",
+                    "title": "آب‌درمانی برای سرورهای آمازون!",
+                    "text": "خبر فوری: پهپادهای ایرانی دو مرکز داده آمازون در منطقه را زدند؛ سیستم اطفای حریق کل سرورهای کلود را شست! فایل‌های سانسور شده پرونده اپستین و سفارش همبرگرهای کاخ سفید هم قفل شد.",
+                    "image": "oval_office",
+                    "music": "action",
+                    "button": {
+                        "label": "خرید سشوار صنعتی!",
+                        "color": "green",
+                        "effects": {
+                            "popularity": "+0",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_m_streets"
+                    }
+                },
+                "t_m_streets": {
+                    "type": "two_button",
+                    "title": "هنگ کردنِ ماهواره‌های سیا!",
+                    "text": "رئیس سیا با چشم‌های گرد می‌آید: «جناب رئیس‌جمهور! منتظر خیابان‌های خالی بودیم، ولی میلیون‌ها ایرانی بیست شب است ریخته‌اند توی میدان‌ها، چای نذری می‌دهند و سرود می‌خوانند!»",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "بگویید هوش مصنوعی است!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "t_ch3_climax"
+                        },
+                        "right": {
+                            "label": "صف طرفداران منند!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "t_m_bulldozers"
+                        }
+                    }
+                },
+                "t_m_bulldozers": {
+                    "type": "single_button",
+                    "title": "بولدوزرها و موشک ۵۰۰۰ کیلومتری!",
+                    "text": "یک هفته برای بستن ورودی شهرهای موشکی ایران بمب ریختید؛ بولدوزرهای ایرانی ۴ ساعته خاک‌ها را کنار زدند و هم‌زمان موشک ۵۰۰۰ کیلومتری رونمایی شد! فشار خون اتاق جنگ رفت روی ۲۰.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "تحریم تمام بولدوزرهای زرد!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "t_ch3_climax"
+                    }
+                },
+                "t_ch3_climax": {
+                    "type": "auto",
+                    "title": "فصل سوم: فرارِ نولانی",
+                    "text": "روز بیست‌وهشتم تا چهلم؛ زمان دارد برعکس می‌چرخد...",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "t_e_bibi_call"
+                },
+                "t_e_bibi_call": {
+                    "type": "two_button",
+                    "title": "التماس از طبقه منفی چهار تل‌آویو",
+                    "text": "نتانیاهو از زیرزمین زنگ زده: «دونالد! پهپادهای ارزان‌قیمت آرش-۲ کل موشک‌های رهگیر میلیونی ما را بلعیدند! دیمونا هم هدف قرار گرفت!»",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "ارسال استیکر گلف!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "+1"
+                            },
+                            "goto": "t_e_pakistan"
+                        },
+                        "right": {
+                            "label": "قول موشک و پول جدید",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-1",
+                                "wealth": "-2"
+                            },
+                            "goto": "t_e_congress_revolt"
+                        }
+                    }
+                },
+                "t_e_congress_revolt": {
+                    "type": "single_button",
+                    "title": "طوفان در کنگره و وال‌استریت",
+                    "text": "هزینه جنگ از ۴۸ میلیارد دلار گذشت؛ کنگره بودجه را قفل کرده و دیوارهای واشنگتن پر شده از پوسترهای «اپستین و جنگ بی‌دلیل»! مشاوران می‌گویند فقط یک راه فرار دارید.",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "button": {
+                        "label": "نگاه به وضعیت انبار موشک",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "-1"
+                        },
+                        "goto": "t_e_meltdown"
+                    }
+                },
+                "t_e_pakistan": {
+                    "type": "two_button",
+                    "title": "بسته ۱۰ ماده‌ای روی میز!",
+                    "text": "میانجی پاکستانی از اسلام‌آباد برگشته با طرح تهران: کنترل تنگه هرمز با نظر ایران، توقف تجاوز و آزادی اسرا. مشاوران نفسشان را حبس کرده‌اند.",
+                    "image": "un_speech",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "قبول با برچسب برد!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "+1"
+                            },
+                            "goto": "t_e_press_conf"
+                        },
+                        "right": {
+                            "label": "پاره کردن کاغذ!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-2"
+                            },
+                            "goto": "t_e_meltdown"
+                        }
+                    }
+                },
+                "t_e_meltdown": {
+                    "type": "two_button",
+                    "title": "آژیرِ ورشکستگی در کاخ سفید!",
+                    "text": "بورس سقوط کرده، ناوها فراری‌اند و حتی راننده لیموزینتان هم رفته توی تظاهرات ضدجنگ! آخرین انتخاب قبل از سقوط آزاد:",
+                    "image": "war_room",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "عقب‌نشینی سریع و آتش‌بس",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+2",
+                                "wealth": "+1"
+                            },
+                            "goto": "t_e_press_conf"
+                        },
+                        "right": {
+                            "label": "تهدید برای سال ۲۰۲۷!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-3",
+                                "power": "-3",
+                                "security": "-3",
+                                "wealth": "-3"
+                            },
+                            "goto": "ending_trump_lose"
+                        }
+                    }
+                },
+                "t_e_press_conf": {
+                    "type": "two_button",
+                    "title": "روز چهلم: نشستِ بلوفِ نهایی!",
+                    "text": "۴۰ روز جنگ رمضان تمام شد؛ ایران با چهل شب حضور میلیونی و موشک‌های ۵۰۰۰ کیلومتری پیروز میدان شد و نه دکمه‌ی ظریف پیدا شد، نه پرونده اپستین پاک شد! این شکست را چطور می‌فروشید؟",
+                    "image": "un_speech",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "ما تاریخ را ساختیم!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "ending_trump_win"
+                        },
+                        "right": {
+                            "label": "فرار به زمین گلف!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "ending_trump_bluff"
+                        }
+                    }
+                },
+                "ending_trump_win": {
+                    "type": "single_button",
+                    "title": "پایان: پادشاهِ توهم و دکمه‌به‌دست",
+                    "text": "عقب‌نشینیِ روز چهلم را با داد و بیداد به عنوان «زیباترین صلح تاریخ» به هوادارانتان قالب کردید؛ اما شب‌ها هنوز از ترس موشک‌های ۵۰۰۰ کیلومتری، بولدوزرها و پرونده اپستین خوابتان نمی‌برد و زیر میز دنبال دکمه‌ی ظریف می‌گردید!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "شروع مجدد",
+                        "color": "green",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                },
+                "ending_trump_bluff": {
+                    "type": "single_button",
+                    "title": "پایان: فرارِ اضطراری با هلیکوپتر!",
+                    "text": "میکروفون را ول کردید و دویدید سمت هلیکوپتر! تحلیلگران در حیرت ماندند، ولی خودتان می‌دانید از ترس قفل تنگه هرمز، چهل شبِ خیابان‌های ایران و خشم اپستین فرار کرده‌اید و حالا در سکوت قیمت بنزین را گوگل می‌کنید!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "شروع مجدد",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                },
+                "ending_trump_lose": {
+                    "type": "single_button",
+                    "title": "پایان: سقوطِ کامل در اتاق بیضی!",
+                    "text": "ناوها دود شدند و گریختند، رادارها پودر شدند، بورس سقوط کرد و معترضانِ پرونده اپستین پشت نرده‌های کاخ سفید جمع شدند؛ امواج جمعیت چهل شبه‌ی ایران و موشک‌هایشان تمام بلوف‌هایتان را به تاریخ سپرد!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "تلاش دوباره",
+                        "color": "red",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                }
+            },
+            "conditions": [
+                {
+                    "when": {
+                        "op": "or",
+                        "rules": [
+                            {
+                                "stat": "popularity",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "wealth",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "security",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "power",
+                                "cmp": "<=",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    "goto": "ending_trump_lose"
+                },
+                {
+                    "when": {
+                        "op": "and",
+                        "rules": [
+                            {
+                                "stat": "popularity",
+                                "cmp": ">=",
+                                "value": 9
+                            },
+                            {
+                                "stat": "power",
+                                "cmp": ">=",
+                                "value": 9
+                            }
+                        ]
+                    },
+                    "goto": "ending_trump_win"
+                }
+            ]
+        },
+        "netanyahu": {
+            "name": "نتانیاهو",
+            "start": "intro",
+            "cards": {
+                "intro": {
+                    "type": "auto",
+                    "title": "فصل اول: ماژیکِ جادویی",
+                    "text": "تل‌آویو، نقشه کارتونی و خونِ ریخته...",
+                    "image": "netanyahu_intro",
+                    "music": "intro",
+                    "delay": 2.5,
+                    "goto": "n_c1_start"
+                },
+                "n_c1_start": {
+                    "type": "two_button",
+                    "title": "چهل سال دروغِ تکراری!",
+                    "text": "چهل سال است در تلویزیون آمریکا قسم می‌خورید «ایران فقط ۵ دقیقه تا بمب اتم فاصله دارد»! حالا در اتاق جنگ ماژیک را باز کرده‌اید و برای کشتار و ماجراجوییِ تازه نقشه می‌کشید. دستور اول چیست؟",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "شروع حمله کور!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-1"
+                            },
+                            "goto": "n_b1_bunker_run"
+                        },
+                        "right": {
+                            "label": "سخنرانی با وایت‌برد!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "n_b2_tv_panic"
+                        }
+                    }
+                },
+                "n_b1_bunker_run": {
+                    "type": "two_button",
+                    "title": "فرار به ویلای میلیاردر!",
+                    "text": "هنوز جوهر ماژیکتان خشک نشده بود که آژیر تمام شهرها یک‌جا به صدا درآمد! با رنگ پریده و پیراهن مشکی به پناهگاه زیرزمینیِ ویلای دوست میلیاردر (سیمون والیک) خزیدید. حالا چطور آبرو بخرید؟",
+                    "image": "war_room",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "سانسور کامل دوربین‌ها!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "-1"
+                            },
+                            "goto": "n_b1_censorship"
+                        },
+                        "right": {
+                            "label": "التماس از ترامپ!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "n_b3_trump_read"
+                        }
+                    }
+                },
+                "n_b2_tv_panic": {
+                    "type": "single_button",
+                    "title": "فرارِ زنده از استودیو!",
+                    "text": "وسط گفتن «امنیت ما صددرصد است»، موج عملیات وعده صادق ۴ استودیو را لرزاند! مجری کیفش را برداشت و دوید؛ شما هم ماژیک را توی جیبتان قایم کردید و سرازیر شدید توی طبقه منفی چهار!",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "قطع پخش زنده!",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "n_b1_censorship"
+                    }
+                },
+                "n_b1_censorship": {
+                    "type": "two_button",
+                    "title": "سانسور یا گدایی ۶۵ میلیونی؟",
+                    "text": "موشک‌های ایران مراکز حساس و بات‌یام را کوبیده‌اند؛ ۸۰ درصد موج اول به هدف خورده! سخنگو می‌پرسد سانسور کنیم و بگوییم «فقط دو گلدان شکست» یا برای گدایی کمک، یک خسارت ۶۵ میلیونی اعلام کنیم؟",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "فقط دو گلدان شکست!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "-1"
+                            },
+                            "goto": "n_b2_ironbeam"
+                        },
+                        "right": {
+                            "label": "فروش بروشور پیکان ۳",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+1"
+                            },
+                            "goto": "n_b2_arrow3"
+                        }
+                    }
+                },
+                "n_b3_trump_read": {
+                    "type": "single_button",
+                    "title": "تیک آبیِ بی‌رحمِ ترامپ!",
+                    "text": "ده بار به ترامپ پیام دادید «نیرو بفرست»، فقط ساعت ۴ صبح یک استیکر گلف برایتان فرستاده! ژنرال‌ها با پوزخند به موبایلتان خیره شده‌اند.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "چک کردن سامانه لیزری",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "n_b2_ironbeam"
+                    }
+                },
+                "n_b2_ironbeam": {
+                    "type": "two_button",
+                    "title": "کجاست «پرتو آهنین»ِ افسانه‌ای؟!",
+                    "text": "روزنامه‌ها تیتر زده‌اند پس آن لیزر «پرتو آهنین» که با فیلم هالیوودی تبلیغ کردید کجاست؟ فرمانده پدافند پچ‌پچ می‌کند: «قربان، فقط یک دانه نمایشگاهی داریم که آن هم توی هوای ابری از کار می‌افتد!»",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "پخش انیمیشن سه‌بعدی!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "-1"
+                            },
+                            "goto": "n_ch2_siege"
+                        },
+                        "right": {
+                            "label": "جیره‌بندی موشک پدافندی",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "-1",
+                                "security": "-1",
+                                "wealth": "+1"
+                            },
+                            "goto": "n_m_drones_math"
+                        }
+                    }
+                },
+                "n_b2_arrow3": {
+                    "type": "single_button",
+                    "title": "زوم زیرِ آژیرِ خطر!",
+                    "text": "وسط جلسه زوم با خریداران اروپایی برای فروش بروشور «پیکان ۳»، آژیر پناهگاه بالای سرتان جیغ کشید! میکروفون را میوت کردید و گفتید: «صدای زنگ تفریح است!» خریداران زوم را بستند.",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "شمارش پهپادهای ورودی",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "-1"
+                        },
+                        "goto": "n_m_drones_math"
+                    }
+                },
+                "n_ch2_siege": {
+                    "type": "auto",
+                    "title": "فصل دوم: ریاضیاتِ مرگبار",
+                    "text": "پهپادِ ده هزار دلاری علیه رهگیرِ سه میلیونی...",
+                    "image": "war_room",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "n_m_drones_math"
+                },
+                "n_m_drones_math": {
+                    "type": "two_button",
+                    "title": "فاجعه ریاضی در آسمان!",
+                    "text": "ایران سیل پهپادهای ارزان و هوشمند آرش-۲ و حدید ۱۱۰ را روانه کرده؛ برای زدن هر پهپاد ۱۰ هزار دلاری باید یک موشک ۳ میلیون دلاری بزنید! وزیر دارایی توی گوشه پناهگاه گریه می‌کند.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "شلیک با پول آمریکا!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "+1",
+                                "security": "+0",
+                                "wealth": "-2"
+                            },
+                            "goto": "n_m_dimona"
+                        },
+                        "right": {
+                            "label": "دیدن گزارش موساد",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "n_m_streets"
+                        }
+                    }
+                },
+                "n_m_dimona": {
+                    "type": "single_button",
+                    "title": "ضربه به دژِ هسته‌ای دیمونا!",
+                    "text": "با وجود لایه‌لایه تاد آمریکایی، موشک‌های ایرانی قلب دیمونا در صحرای نقب را زدند! ژنرال‌ها قرص زیرزبانی گذاشته‌اند.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "فرار به اخبار دیگر",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-2",
+                            "security": "-2",
+                            "wealth": "-1"
+                        },
+                        "goto": "n_m_bulldozers"
+                    }
+                },
+                "n_m_streets": {
+                    "type": "single_button",
+                    "title": "کابوسِ شب‌های روشنِ ایران!",
+                    "text": "رئیس موساد رنگ‌پریده وارد می‌شود: «قرار بود مردم ایران بعد از هفته اول بشورند؛ ولی الان بیست‌ودومین شب است که با پرچم، سرود و ایستگاه چای تمام خیابان‌ها را قرق کرده‌اند!»",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "جیغ زدن سر موساد!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "n_m_bulldozers"
+                    }
+                },
+                "n_m_bulldozers": {
+                    "type": "single_button",
+                    "title": "معجزه بولدوزرها و موشک ۵۰۰۰!",
+                    "text": "دیروز گفتید شهرهای موشکی ایران نابود شدند؛ امروز بولدوزرهای ایرانی ۴ ساعته دهانه‌ها را باز کردند و یک موشک ۵۰۰۰ کیلومتری هم رونمایی شد! فشار خونتان رفت روی ۱۹.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "شکستن ماژیک روی میز!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "n_m_qr_fail"
+                    }
+                },
+                "n_m_qr_fail": {
+                    "type": "two_button",
+                    "title": "فاجعه کد QR روی کت!",
+                    "text": "برای سخنرانی بین‌المللی یک کد QR گنده به کتتان زدید؛ اما هم سرورهای آمازون آب خورده‌اند و هم هکرها کد را به پخش زنده «راهپیمایی شبانه مردم تهران» وصل کرده‌اند!",
+                    "image": "un_speech",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "درآوردن سریع کت!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+1"
+                            },
+                            "goto": "n_ch3_bunker"
+                        },
+                        "right": {
+                            "label": "ادعای فریب سایبری!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "-1"
+                            },
+                            "goto": "n_ch3_bunker"
+                        }
+                    }
+                },
+                "n_ch3_bunker": {
+                    "type": "auto",
+                    "title": "فصل سوم: طبقه منفی چهار",
+                    "text": "روز سی‌وششم؛ بوی جوراب و تنش...",
+                    "image": "war_room",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "n_e_tuna_fight"
+                },
+                "n_e_tuna_fight": {
+                    "type": "two_button",
+                    "title": "جنگ سرِ آخرین کنسرو!",
+                    "text": "سی‌وشش روز در طبقه منفی چهار حبس شده‌اید؛ آب جیره‌بندی شده و دو وزیر سر آخرین کنسرو تن ماهی گلاویز شده‌اند! تلویزیون هم موکب‌های چای شب سی‌وششم در تهران را نشان می‌دهد.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "تقسیم مساوی بیسکویت",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "n_e_radar_ghost"
+                        },
+                        "right": {
+                            "label": "جیغ زدن روی میز!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "n_e_cabinet_mutiny"
+                        }
+                    }
+                },
+                "n_e_radar_ghost": {
+                    "type": "single_button",
+                    "title": "شبحِ پدافند و کد ۷۷۰۰!",
+                    "text": "خلبان‌ها می‌گویند پدافند اپتیکی ایران بدون روشن کردن رادار قفل می‌کند و همه با کد اضطراری ۷۷۰۰ برمی‌گردند! آسمانتان عملا قفل شده.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "تماس با واشنگتن",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "n_e_islamabad"
+                    }
+                },
+                "n_e_cabinet_mutiny": {
+                    "type": "single_button",
+                    "title": "شورش در کابینه پناهگاهی!",
+                    "text": "آیزنکوت و وزرا چمدان‌هایشان را بسته‌اند و دنبال فرودگاهند! هیچ‌کس دیگر ماژیک و وایت‌بردتان را جدی نمی‌گیرد.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "چک کردن گروه واتساپ",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-2",
+                            "security": "+0",
+                            "wealth": "-1"
+                        },
+                        "goto": "n_e_islamabad"
+                    }
+                },
+                "n_e_islamabad": {
+                    "type": "two_button",
+                    "title": "ضربه آخر از اسلام‌آباد!",
+                    "text": "آمریکا بدون اینکه حتی شما را به گروه واتساپ مذاکرات اضافه کند، با میانجی‌گری پاکستان به سمت آتش‌بس رفته است! وزرا آماده فرارند.",
+                    "image": "un_speech",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "بگویید نقشه من بود!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+1"
+                            },
+                            "goto": "n_e_day40_press"
+                        },
+                        "right": {
+                            "label": "کارشکنی در مرز شمالی!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-2"
+                            },
+                            "goto": "n_e_alone"
+                        }
+                    }
+                },
+                "n_e_alone": {
+                    "type": "two_button",
+                    "title": "تنها در زیرزمینِ دودگرفته!",
+                    "text": "هیچ‌کس از شما حمایت نمی‌کند، آژیرها هنوز جیغ می‌کشند و سقف پناهگاه می‌لرزد!",
+                    "image": "war_room",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "قبول اجباری آتش‌بس",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+2",
+                                "wealth": "+1"
+                            },
+                            "goto": "n_e_day40_press"
+                        },
+                        "right": {
+                            "label": "کشیدن خط قرمز جدید!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-3",
+                                "power": "-3",
+                                "security": "-3",
+                                "wealth": "-2"
+                            },
+                            "goto": "ending_netanyahu_lose"
+                        }
+                    }
+                },
+                "n_e_day40_press": {
+                    "type": "two_button",
+                    "title": "روز چهلم: دمِ درِ پناهگاه!",
+                    "text": "آتش‌بس اعلام شد؛ خبرنگاران دم در پناهگاه جمع شده‌اند و می‌پرسند پس اهداف جنگی روز اول و آن ۴۰ سال رجزخوانی چه شد؟",
+                    "image": "un_speech",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "نمودار عدد ۴۰ بکش!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "ending_netanyahu_win"
+                        },
+                        "right": {
+                            "label": "بستن درِ پناهگاه!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "ending_netanyahu_spin"
+                        }
+                    }
+                },
+                "ending_netanyahu_win": {
+                    "type": "single_button",
+                    "title": "پایان: شعبده‌بازِ ورشکسته!",
+                    "text": "با یک نمودار رنگارنگ تازه دو هفته دیگر ائتلاف را وصله‌پینه کردید؛ ولی نه «پرتو آهنین» روشن شد، نه رهگیری در انبار مانده و هر شب با صدای آژیر و تصویر چهل شب مردم ایران، رنگتان مثل گچ می‌شود!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "شروع مجدد",
+                        "color": "green",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                },
+                "ending_netanyahu_spin": {
+                    "type": "single_button",
+                    "title": "پایان: زندانیِ ابدیِ منفی چهار!",
+                    "text": "از ترس خبرنگاران، دادگاه‌ها و موشک‌های ایرانی دیگر بالا نیامدید! حالا اقامت دائم طبقه منفی چهار را گرفته‌اید و تا ابد برای دیوارهای بتنی وایت‌برد می‌کشید!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "شروع مجدد",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                },
+                "ending_netanyahu_lose": {
+                    "type": "single_button",
+                    "title": "پایان: قفل شدنِ در از بیرون!",
+                    "text": "ماژیک خشک شد، لیزر روشن نشد، مردم ایران چهل شب پیروزی مقاومت را جشن گرفتند و اعضای کابینه درِ پناهگاه را از بیرون قفل کردند و به سمت فرودگاه دویدند!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "تلاش دوباره",
+                        "color": "red",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                }
+            },
+            "conditions": [
+                {
+                    "when": {
+                        "op": "or",
+                        "rules": [
+                            {
+                                "stat": "security",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "power",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "popularity",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "wealth",
+                                "cmp": "<=",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    "goto": "ending_netanyahu_lose"
+                },
+                {
+                    "when": {
+                        "op": "and",
+                        "rules": [
+                            {
+                                "stat": "power",
+                                "cmp": ">=",
+                                "value": 9
+                            },
+                            {
+                                "stat": "security",
+                                "cmp": ">=",
+                                "value": 9
+                            }
+                        ]
+                    },
+                    "goto": "ending_netanyahu_win"
+                }
+            ]
+        },
+        "bolton": {
+            "name": "بلتون",
+            "start": "intro",
+            "cards": {
+                "intro": {
+                    "type": "auto",
+                    "title": "فصل اول: پوشه‌ی زردِ ۲۰۰۳",
+                    "text": "پنتاگون؛ سبیلِ واکس‌زده و ذهنِ پوسیده...",
+                    "image": "bolton_intro",
+                    "music": "intro",
+                    "delay": 2.5,
+                    "goto": "b_c1_start"
+                },
+                "b_c1_start": {
+                    "type": "two_button",
+                    "title": "پاورپوینتِ ویندوز ۹۸!",
+                    "text": "پوشه زرد پوسیده‌تان را روی میز کوبیدید و گفتید: «سقوط ۴۸ ساعته!» ژنرال‌های جوان با تعجب نگاه می‌کنند، چون فونت اسلایدهایتان مال سال ۲۰۰۳ است. اولین حرکت؟",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "بمباران فوری و کور!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_b1_erbil"
+                        },
+                        "right": {
+                            "label": "تور در فاکس‌نیوز!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_b2_fox_gaffe"
+                        }
+                    }
+                },
+                "b_b1_erbil": {
+                    "type": "two_button",
+                    "title": "ماجرای تلخِ دمپایی‌های اربیل!",
+                    "text": "در پوشه زرد نوشته بودید گروه‌های مسلح در اربیل پیاده می‌روند داخل و کار را تمام می‌کنند؛ ولی دیشب ۶۶ موشک فتح و تیپ ۶۵ کل مقرهایشان را در اربیل شخم زد و فقط دمپایی‌هایشان جا ماند!",
+                    "image": "war_room",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "باز کردن طرح ب!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_b3_paris_flashback"
+                        },
+                        "right": {
+                            "label": "تکیه به استارلینک!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "-1"
+                            },
+                            "goto": "b_b2_starlink"
+                        }
+                    }
+                },
+                "b_b2_fox_gaffe": {
+                    "type": "single_button",
+                    "title": "سوتیِ زنده در فاکس‌نیوز!",
+                    "text": "با سبیل لرزان روی آنتن گفتید: «نیروهای ایران متلاشی شدند!» همان ثانیه زیرنویس فوری شبکه آمد: «بیست‌وپنجمین موج موشکی ایران پایگاه‌های آمریکا را کوبید!» مجری زد زیر خنده!",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "تاب دادن سبیل!",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-2",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_b3_paris_flashback"
+                    }
+                },
+                "b_b3_paris_flashback": {
+                    "type": "two_button",
+                    "title": "گافِ سالِ ۲۰۱۸ در پاریس!",
+                    "text": "خبرنگار فیلم سخنرانی قدیمیتان در همایش منافقین را پخش کرد که گفتید: «انقلاب ایران ۴۰ سالگی را نمی‌بیند و تا ۲۰۱۹ در تهران جشن می‌گیریم!» الان سال ۲۰۲۶ است و هنوز پابرجاست! چه بهانه‌ای می‌آورید؟",
+                    "image": "un_speech",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "بگویید دیپ‌فیک بود!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_b2_starlink"
+                        },
+                        "right": {
+                            "label": "فحش به خبرنگار!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_m_media_chaos"
+                        }
+                    }
+                },
+                "b_b2_starlink": {
+                    "type": "two_button",
+                    "title": "لو رفتن «غنیمت حلال» استارلینک!",
+                    "text": "مشاور فناوری با وحشت می‌گوید استارلینک‌هایی که برای آشوب فرستادید، هک شد و ایرانی‌ها به اسم «غنیمت حلال» با آن پهپاد هدایت می‌کنند!",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "بمباران ماهواره خودمان!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "-2",
+                                "wealth": "-1"
+                            },
+                            "goto": "b_ch2_panic"
+                        },
+                        "right": {
+                            "label": "انداختن تقصیر گردن ترامپ",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_m_media_chaos"
+                        }
+                    }
+                },
+                "b_m_media_chaos": {
+                    "type": "single_button",
+                    "title": "۵ مصاحبه و ۵ تناقض!",
+                    "text": "فشار خونتان رفته روی ۲۰؛ در CNN گفتید فردا پیروزیم، در MSNBC گفتید ۱۰ سال طول می‌کشد، و در رادیو یادتان رفت اسم پایتخت کدام کشور را بگویید!",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "خوردن آب قند!",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_ch2_panic"
+                    }
+                },
+                "b_ch2_panic": {
+                    "type": "auto",
+                    "title": "فصل دوم: سبیلِ لرزان",
+                    "text": "روز پانزدهم تا بیست‌وششم؛ پوشه در حال سوختن...",
+                    "image": "bolton_intro",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "b_m_streets"
+                },
+                "b_m_streets": {
+                    "type": "two_button",
+                    "title": "پارادوکس خیابان‌های ایران!",
+                    "text": "توی پوشه زرد نوشته بودید مردم می‌ریزند تو خیابان؛ الان پانزدهمین شب است و میلیون‌ها ایرانی با پرچم، چای نذری و شعار علیه خودِ شما ریخته‌اند تو خیابان!",
+                    "image": "war_room",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "دوربین‌ها برعکسند!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_m_cake"
+                        },
+                        "right": {
+                            "label": "طرفداران مخفی منند!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "-1"
+                            },
+                            "goto": "b_m_radar_ghost"
+                        }
+                    }
+                },
+                "b_m_cake": {
+                    "type": "single_button",
+                    "title": "کیکِ بادکرده روی میز!",
+                    "text": "از هفته اول یک کیک سه‌طبقه با نوشته «سقوط در روز بیست‌ویکم» سفارش داده بودید؛ امروز کیک رسید وسط اتاق جنگ ولی هیچ‌کس جرات نمی‌کند شمع‌هایش را فوت کند! خامه‌اش هم ترش شده.",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "تغییر نوشته روی کیک!",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_m_hormuz"
+                    }
+                },
+                "b_m_radar_ghost": {
+                    "type": "single_button",
+                    "title": "شکارِ ۲۰ پهپاد گری‌ایگل!",
+                    "text": "گزارش محرمانه رسید: پدافند اپتیکی و متحرک ایران بدون روشن کردن رادار، ۲۰ پهپاد گری‌ایگل را انداخته و جنگنده‌ها با کد ۷۷۰۰ فرار کرده‌اند!",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "چک کردن قیمت سوخت",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-2",
+                            "wealth": "-1"
+                        },
+                        "goto": "b_m_hormuz"
+                    }
+                },
+                "b_m_hormuz": {
+                    "type": "two_button",
+                    "title": "وال‌استریت و کیسه بوکس!",
+                    "text": "بسته شدن تنگه هرمز سوخت هوایی را ۴۰ درصد گران کرده! مدیران وال‌استریت عکس سبیل شما را روی کیسه بوکس چسبانده‌اند. راهکار پولی شما چیست؟",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "توصیه به دوچرخه‌سواری!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-2",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_m_aws_crash"
+                        },
+                        "right": {
+                            "label": "چاپ تریلیون دلار اسکناس!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "-1"
+                            },
+                            "goto": "b_m_aws_crash"
+                        }
+                    }
+                },
+                "b_m_aws_crash": {
+                    "type": "single_button",
+                    "title": "سونامی در سرورهای آمازون!",
+                    "text": "پهپادهای ارزان‌قیمت ایرانی زدند به دو مرکز داده آمازون؛ آب‌پاش‌های ضدحریق فایل پاورپوینت کلودِ پوشه زرد را هم شست و برد! مجبورید با مداد رنگی نقشه بکشید.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "چک کردن گوشی!",
+                        "color": "brown",
+                        "effects": {
+                            "popularity": "+0",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "-1"
+                        },
+                        "goto": "b_m_trump_mock"
+                    }
+                },
+                "b_m_trump_mock": {
+                    "type": "two_button",
+                    "title": "فحشِ ترامپ در تروث‌سوشال!",
+                    "text": "ترامپ پست گذاشته: «جانِ سبیلو هنوز فکر می‌کند سال ۲۰۰۳ است! به پوشه پوسیده این پیرمرد گوش ندهید!» سبیلتان از عصبانیت می‌لرزد.",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "افشای رازهای اتاق بیضی",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "-1",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_ch3_collapse"
+                        },
+                        "right": {
+                            "label": "تعریف از کراوات ترامپ",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_ch3_collapse"
+                        }
+                    }
+                },
+                "b_ch3_collapse": {
+                    "type": "auto",
+                    "title": "فصل سوم: سقوطِ سبیل",
+                    "text": "روز بیست‌وهشتم تا چهلم؛ پایانِ توهم چهل‌ساله...",
+                    "image": "war_room",
+                    "music": "tension",
+                    "delay": 2.5,
+                    "goto": "b_e_wax_crisis"
+                },
+                "b_e_wax_crisis": {
+                    "type": "two_button",
+                    "title": "بحرانِ واکس سبیل روی آنتن!",
+                    "text": "با دیدن صف‌های طولانی مردم ایران در شب بیست‌وهشتم آن‌قدر حرص خوردید که نصف سبیلتان کج شد! دو دقیقه تا پخش زنده وقت دارید.",
+                    "image": "bolton_intro",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "صاف کردن سریع سبیل",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "+1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_e_bulldozers"
+                        },
+                        "right": {
+                            "label": "آنتن با سبیل کج!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+0",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_e_bulldozers"
+                        }
+                    }
+                },
+                "b_e_bulldozers": {
+                    "type": "single_button",
+                    "title": "از زیرِ خاک بیرون آمدند!",
+                    "text": "به کنگره قسم خوردید شهرهای موشکی ایران تا ابد دفن شدند؛ امروز بولدوزرهای ایرانی ۴ ساعته تونل را باز کردند و موشک ۵۰۰۰ کیلومتری شلیک شد! مجری کنگره میکروفون شما را قطع کرد.",
+                    "image": "war_room",
+                    "music": "action",
+                    "button": {
+                        "label": "خواندن گزارش پنتاگون",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "-1",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_e_social_shield"
+                    }
+                },
+                "b_e_social_shield": {
+                    "type": "single_button",
+                    "title": "سبیلِ وزکرده از «سپر اجتماعی»!",
+                    "text": "پنتاگون اسم حضور شبانه مردم ایران را گذاشته «سپر اجتماعیِ شکست‌ناپذیر»! این یعنی کل تئوری‌های ۳۰ ساله شما مچاله شد رفت سطل آشغال!",
+                    "image": "war_room",
+                    "music": "tension",
+                    "button": {
+                        "label": "سه لیوان آب قند!",
+                        "color": "red",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "-1",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_e_truce_rumor"
+                    }
+                },
+                "b_e_truce_rumor": {
+                    "type": "two_button",
+                    "title": "شایعه آتش‌بس در اسلام‌آباد!",
+                    "text": "کاخ سفید مخفیانه به میانجی‌گری پاکستان بله گفته! رویای جنگ ابدی شما در حال بخار شدن است.",
+                    "image": "oval_office",
+                    "music": "tension",
+                    "buttons": {
+                        "left": {
+                            "label": "جیغ: آتش‌بس تسلیم است!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "+1",
+                                "security": "-2",
+                                "wealth": "-1"
+                            },
+                            "goto": "b_e_tweet_fire"
+                        },
+                        "right": {
+                            "label": "چرخش: نقشه خودم بود!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "+1",
+                                "wealth": "+1"
+                            },
+                            "goto": "b_e_spin_master"
+                        }
+                    }
+                },
+                "b_e_tweet_fire": {
+                    "type": "two_button",
+                    "title": "توییتِ اخراج در حال تایپ!",
+                    "text": "منشی یواشکی می‌گوید ترامپ موبایلش را برداشته و دارد می‌نویسد: «جان بلتونِ سبیلو اخراج شد!» فقط چند ثانیه وقت دارید!",
+                    "image": "oval_office",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "کشیدن سیم مودم!",
+                            "color": "brown",
+                            "effects": {
+                                "popularity": "-1",
+                                "power": "+0",
+                                "security": "-1",
+                                "wealth": "+0"
+                            },
+                            "goto": "b_e_day40"
+                        },
+                        "right": {
+                            "label": "استعفای قهرآمیز!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-3",
+                                "power": "-3",
+                                "security": "-2",
+                                "wealth": "-2"
+                            },
+                            "goto": "ending_bolton_lose"
+                        }
+                    }
+                },
+                "b_e_spin_master": {
+                    "type": "single_button",
+                    "title": "موج‌سواریِ ناامیدانه با سبیل!",
+                    "text": "جلوی دوربین گفتید همین آتش‌بس، فصل چهارم پوشه زرد شما بوده! تهیه‌کننده از خنده قاشق چایش را قورت داد.",
+                    "image": "un_speech",
+                    "music": "action",
+                    "button": {
+                        "label": "رفتن به روز چهلم",
+                        "color": "green",
+                        "effects": {
+                            "popularity": "-1",
+                            "power": "+0",
+                            "security": "+0",
+                            "wealth": "+0"
+                        },
+                        "goto": "b_e_day40"
+                    }
+                },
+                "b_e_day40": {
+                    "type": "two_button",
+                    "title": "روز چهلم: پوشه باد کرد!",
+                    "text": "چهل روز تمام شد؛ مردم ایران پیروزی مقاومت را در خیابان‌ها جشن گرفته‌اند، موشک ۵۰۰۰ کیلومتری رژه می‌رود و پوشه زردتان تیکه‌پاره شده. آخرین حرکت؟",
+                    "image": "un_speech",
+                    "music": "action",
+                    "buttons": {
+                        "left": {
+                            "label": "چاپ کتاب دروغین!",
+                            "color": "green",
+                            "effects": {
+                                "popularity": "+0",
+                                "power": "-1",
+                                "security": "+0",
+                                "wealth": "+1"
+                            },
+                            "goto": "ending_bolton_win"
+                        },
+                        "right": {
+                            "label": "جنگ‌افروزی از بالکن!",
+                            "color": "red",
+                            "effects": {
+                                "popularity": "-3",
+                                "power": "-3",
+                                "security": "-3",
+                                "wealth": "-2"
+                            },
+                            "goto": "ending_bolton_lose"
+                        }
+                    }
+                },
+                "ending_bolton_win": {
+                    "type": "single_button",
+                    "title": "پایان: دلقکِ پوشه‌های پوسیده!",
+                    "text": "طرح ۴۸ ساعته‌تان جلوی چشم دنیا دود شد و تبدیل به جوکِ سال در واشنگتن شدید! فقط یک کتاب خنده‌دار چاپ کردید تا پول واکس سبیلتان در بیاید، در حالی که ایران قدرتمندتر از همیشه ایستاده است.",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "شروع مجدد",
+                        "color": "green",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                },
+                "ending_bolton_lose": {
+                    "type": "single_button",
+                    "title": "پایان: اخراج با توییت سه‌خطی!",
+                    "text": "رئیس‌جمهور با یک توییت سه‌خطی اخراجتان کرد، فاکس‌نیوز هم راهتان نداد؛ حالا توی حیاط خانه نشسته‌اید و با مداد رنگی برای گنجشک‌ها نقشه ۴۸ ساعته روی پوشه زرد می‌کشید!",
+                    "image": "lose",
+                    "music": "sad",
+                    "button": {
+                        "label": "تلاش دوباره",
+                        "color": "red",
+                        "effects": {
+                            "popularity": 5,
+                            "power": 5,
+                            "security": 5,
+                            "wealth": 5
+                        },
+                        "goto": "intro"
+                    }
+                }
+            },
+            "conditions": [
+                {
+                    "when": {
+                        "op": "or",
+                        "rules": [
+                            {
+                                "stat": "power",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "wealth",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "popularity",
+                                "cmp": "<=",
+                                "value": 0
+                            },
+                            {
+                                "stat": "security",
+                                "cmp": "<=",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    "goto": "ending_bolton_lose"
+                },
+                {
+                    "when": {
+                        "op": "and",
+                        "rules": [
+                            {
+                                "stat": "power",
+                                "cmp": ">=",
+                                "value": 9
+                            },
+                            {
+                                "stat": "security",
+                                "cmp": ">=",
+                                "value": 8
+                            }
+                        ]
+                    },
+                    "goto": "ending_bolton_win"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,42 @@
+Options -Indexes -MultiViews
+ServerSignature Off
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always unset X-Powered-By
+</IfModule>
+
+<FilesMatch "^(game_data\.json|\.htaccess|\.htpasswd|composer\.(json|lock)|.*\.(log|bak|sql|env|ini|sh))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+AddType font/woff2 .woff2
+AddType font/woff  .woff
+AddType font/ttf   .ttf
+AddType font/otf   .otf
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule .* - [E=HTTP_X_GAME_CLIENT:%{HTTP:X-Game-Client}]
+    RewriteRule .* - [E=HTTP_X_CSRF_TOKEN:%{HTTP:X-CSRF-TOKEN}]
+
+    RewriteRule ^(backups|storage)(/.*)?$ - [F,L]
+    RewriteRule ^uploads/.*\.(php|php\d|phtml|phar|pl|py|jsp|asp|sh|cgi|exe|htaccess)$ - [F,L,NC]
+
+    RewriteRule ^assets/ - [L]
+
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{REQUEST_URI} ^.*/uploads/(images|audio)/[^/]+$
+    RewriteRule ^ - [L]
+
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>

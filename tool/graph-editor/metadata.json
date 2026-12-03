@@ -1,0 +1,6 @@
+{
+  "name": "The Gambler Story Graph Editor",
+  "description": "TGSGE - ویرایشگر حرفه‌ای گراف داستانی و شبیه‌ساز سناریو با معماری نود-محور مشابه Unreal Engine Blueprint",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
